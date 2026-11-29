@@ -1,0 +1,1 @@
+Generate figures only from validated experiment logs: reward per attempt, maximum progress, detected falls, and independently measured lap completion/time. No figures yet because AI4b has not run in Dolphin.

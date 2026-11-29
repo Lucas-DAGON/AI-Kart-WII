@@ -1,0 +1,11 @@
+{
+  "model": "C:\\Users\\lucas\\source\\repos\\GameManagerSolution\\gameImplementations\\Mario_Kart_WII_Team_Warfare\\Mario_Kart_WII_Team_Warfare\\AI-Kart-WII\\ai_kart_wii\\training\\models\\imitation_rgb_v1.pt",
+  "samples": 2003,
+  "train": 1602,
+  "validation": 401,
+  "validation_loss": 0.224070206284523,
+  "sources": [
+    "C:\\Users\\lucas\\source\\repos\\GameManagerSolution\\gameImplementations\\Mario_Kart_WII_Team_Warfare\\Mario_Kart_WII_Team_Warfare\\AI-Kart-WII\\ai_kart_wii\\training\\recorded_runs\\20261125-211655_track12_dtm"
+  ],
+  "device": "cpu"
+}

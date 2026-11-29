@@ -1,0 +1,1 @@
+Store original q_attempts and time_trial CSVs here with a note containing date, track, vehicle, automatic mode, Q schema/checkpoint, epsilon, max steer, restart settings, manual interventions and outcome. Do not overwrite original logs. No AI4b live data has been collected yet.
